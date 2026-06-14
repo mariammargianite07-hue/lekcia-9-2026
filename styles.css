@@ -1,0 +1,140 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+}
+.header img {
+  margin-top: 33px;
+  width: 38px;
+  height: 40px;
+  margin-left: 78px;
+}
+.header .nav li {
+  list-style: none;
+}
+.header .nav {
+  margin-top: 33px;
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  margin-right: 78px;
+}
+.header .nav a {
+  text-decoration: none;
+  color: rgba(99, 96, 96, 1);
+  width: 52px;
+  height: 20px;
+  font-family: Helvetica;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 17px;
+}
+.content {
+  margin-top: 31px;
+  display: flex;
+  gap: 50px;
+  width: 100%;
+  height: auto;
+}
+.content img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.content h3 {
+  position: absolute;
+  top: 322px;
+  left: 407px;
+  display: flex;
+  justify-content: center;
+  font-family: Helvetica;
+  font-weight: 400;
+  font-style: Bold;
+  font-size: 79px;
+  color: rgba(255, 255, 255, 1);
+}
+.content p {
+  position: absolute;
+  display: flex;
+  left: 530px;
+  top: 570px;
+  justify-content: center;
+  font-family: Helvetica;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 19px;
+  color: rgba(255, 255, 255, 1);
+}
+
+.information {
+  display: inline-block;
+  align-items: left;
+  margin-top: 84px;
+  margin-left: 100px;
+  height: 820px;
+  width: 318px;
+}
+.information .discover {
+  width: 89px;
+  height: 20px;
+  font-family: Helvetica;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 17px;
+ 
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.information .description {
+  width: 235px;
+  height: 115px;
+  font-family: Helvetica;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.information p {
+  color: rgba(99, 96, 96, 1);
+}
+
+.images img {
+  width: 286px;
+  height: 195px;
+}
+
+.images  {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 33px;
+  height: 904px;
+  width: 1022px;
+  margin-top: 84px;
+}
+
+.body {
+  display: flex;
+}
+
+.images .image {
+  display: flex;
+  flex-direction: column;
+}
+.images .image p {
+  width: 286px;
+  height: 63px;
+}
+
+.images .image h2 {
+height: 22px;
+font-family: Helvetica;
+font-weight: 400;
+font-style: Regular;
+font-size: 19px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
